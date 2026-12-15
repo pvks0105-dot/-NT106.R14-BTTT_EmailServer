@@ -9,6 +9,6 @@ Chương trình WinForms (.NET 9) gửi email qua Gmail SMTP bằng MailKit: h�
 
 ## Chạy
 ```
-dotnet run --project EmailSender
+dotnet run
 ```
 SMTP: smtp.gmail.com, cổng 587, STARTTLS.
